@@ -1,21 +1,17 @@
 # automation_scripts
 
-## Overview
+This repository contains miscellaneous automation scripts.
 
-This project lacks detailed documentation.
+## Current Status
 
-## Suggested improvements:
-
-- Project description and purpose
+Documentation is minimal. To improve portfolio impact, I'll enhance:
+- README with detailed descriptions
 - Installation and usage instructions
-- Contribution guidelines
-- License information
+- Add badges (build, license)
 
-## Suggested README structure
+## Next Steps
 
-1. Project title
-2. Description
-3. Installation
-4. Usage
-5. Contribution
-6. License
+- Analyze existing scripts
+- Organize for clarity
+- Add comments where missing
+- Open PR with improvements
